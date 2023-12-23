@@ -257,7 +257,7 @@ class ConnectionState:
             if 'call' in data:
                 # call state message edit
                 message._handle_call(data['call'])
-            elif 'content' not in data:
+            elif 'content' not in data and 'embeds' in data:
                 # embed only edit
                 message.embeds = data['embeds']
             else:
