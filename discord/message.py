@@ -129,7 +129,7 @@ class Message:
         self.timestamp = utils.parse_time(data.get('timestamp'))
         self.tts = data.get('tts', False)
         self.pinned = data.get('pinned', False)
-        self.content = data.get('content')
+        self.content = data.get('content', '')
         self.mention_everyone = data.get('mention_everyone')
         self.embeds = data.get('embeds')
         self.id = data.get('id')
